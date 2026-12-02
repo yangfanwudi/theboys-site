@@ -35,6 +35,7 @@
     }
     * { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     body {
       margin: 0;
       background: var(--bg);
@@ -126,10 +127,10 @@
     .btn:hover { color: var(--red-2); border-color: var(--line-2); }
     .btn:active { transform: translateY(1px); }
     .btn--primary {
-      background: linear-gradient(160deg, var(--red-2), var(--red) 55%, var(--red-dark));
+      background: linear-gradient(160deg, var(--red), var(--red-dark));
       border-color: var(--red); color: #fff; font-weight: 600;
     }
-    .btn--primary:hover { color: #fff; filter: brightness(1.08); border-color: var(--red-2); }
+    .btn--primary:hover { color: #fff; border-color: var(--red-2); }
     .btn--sm { padding: 6px 13px; font-size: .84rem; }
 
     textarea#fb-text {
