@@ -16,7 +16,7 @@
   --red-2: #f0434d;
   --red-dark: #8f1d24;
   --navy: #274690;
-  --blue: #3f74e0;
+  --blue: #5b8bf0;
   --gold: #d4a94e;
   --green: #3fbf7f;
   --radius: 16px;
@@ -900,9 +900,10 @@ code {
   margin-bottom: 14px;
 }
 .footer-feedback a {
+  display: inline-block;
   color: var(--red-2);
   font-weight: 600;
-  padding-bottom: 1px;
+  padding: 5px 8px 6px;
   border-bottom: 1px dashed rgba(240, 67, 77, 0.5);
   transition: color 0.15s ease, border-color 0.15s ease;
 }

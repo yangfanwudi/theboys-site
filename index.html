@@ -11,17 +11,21 @@
   <meta property="og:site_name" content="Haste × The Boys Character Pack">
   <meta property="og:title" content="Haste × The Boys 角色模组 | 祖国人 · 火车头">
   <meta property="og:description" content="《Haste》非官方粉丝模型替换包：祖国人、火车头两套皮肤，基于 AethaModelSwap 框架，附安装步骤与当前进度。">
-  <meta property="og:image" content="https://yangfanwudi.github.io/theboys-site/assets/Homelander.99031.png">
+  <meta property="og:image" content="https://theboys.vocabfan.online/assets/og-cover.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Haste × The Boys 粉丝模型替换包：祖国人与火车头角色立绘">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Haste × The Boys 角色模组 | 祖国人 · 火车头">
   <meta name="twitter:description" content="《Haste》非官方粉丝模型替换包：祖国人、火车头两套皮肤，基于 AethaModelSwap 框架，附安装步骤与当前进度。">
-  <meta name="twitter:image" content="https://yangfanwudi.github.io/theboys-site/assets/Homelander.99031.png">
+  <meta name="twitter:image" content="https://theboys.vocabfan.online/assets/og-cover.jpg">
 
   <link rel="icon" type="image/png" href="assets/Homelander.99031.png">
-  <link rel="stylesheet" href="css/style.css?v=2">
+  <link rel="stylesheet" href="css/style.css?v=3">
   <script>
     (function () {
       try {
@@ -32,8 +36,8 @@
       } catch (e) { /* 本地存储不可用时保持默认中文 */ }
     })();
   </script>
-  <link rel="canonical" href="https://yangfanwudi.github.io/theboys-site/">
-  <meta property="og:url" content="https://yangfanwudi.github.io/theboys-site/">
+  <link rel="canonical" href="https://theboys.vocabfan.online/">
+  <meta property="og:url" content="https://theboys.vocabfan.online/">
 </head>
 <body>
   <header class="site-header">
@@ -49,7 +53,7 @@
         <a href="#progress"><span data-lang="zh">进度</span><span data-lang="en">Progress</span></a>
         <a href="#credits"><span data-lang="zh">致谢</span><span data-lang="en">Credits</span></a>
       </nav>
-      <button id="lang-toggle" type="button" onclick="switchLang()" aria-label="切换语言 Switch language">
+      <button id="lang-toggle" type="button" onclick="switchLang()" aria-label="切换语言 Switch language EN 中文">
         <span data-lang="zh">EN</span>
         <span data-lang="en">中文</span>
       </button>
@@ -79,8 +83,8 @@
             <span class="t-boys">THE&nbsp;BOYS</span>
           </h1>
           <p class="hero-tagline">
-            <span data-lang="zh">三角色模型替换模组</span>
-            <span data-lang="en">A three-character model replacement mod</span>
+            <span data-lang="zh">两角色模型替换模组</span>
+            <span data-lang="en">A two-character model replacement mod</span>
           </p>
           <p class="hero-lead">
             <span data-lang="zh">为 Steam 游戏《Haste》制作的非官方粉丝模组：通过创意工坊的 AethaModelSwap 框架，把《黑袍纠察队》的祖国人（Homelander）与火车头（A-Train）替换进主角外观。纯模型替换、不含可执行代码，第一版仅支持 Windows。</span>
@@ -97,7 +101,7 @@
             </a>
           </p>
           <ul class="hero-stats">
-            <li><strong>3</strong><span data-lang="zh">皮肤</span><span data-lang="en">skins</span></li>
+            <li><strong>2</strong><span data-lang="zh">皮肤</span><span data-lang="en">skins</span></li>
             <li><strong>Windows</strong><span data-lang="zh">第一版平台</span><span data-lang="en">first-release platform</span></li>
             <li><strong>Unity 6000.2.13f1</strong><span data-lang="zh">与游戏同版本构建</span><span data-lang="en">built with the game's engine</span></li>
             <li><strong>AethaModelSwap</strong><span data-lang="zh">前置框架</span><span data-lang="en">required framework</span></li>
@@ -105,8 +109,8 @@
         </div>
         <figure class="hero-figure">
           <div class="poster-frame">
-            <img src="assets/Homelander.99031.png" alt="祖国人游戏内皮肤图标：深蓝制服、金色鹰饰肩甲、红白条纹披风 Homelander in-game skin icon">
-            <img src="assets/ATrain.99033.png" alt="火车头游戏内皮肤图标：蓝白竞速服与发光的蓝色胸口徽标 A-Train in-game skin icon">
+            <img src="assets/Homelander.99031.png" width="256" height="256" alt="祖国人游戏内皮肤图标：深蓝制服、金色鹰饰肩甲、红白条纹披风 Homelander in-game skin icon">
+            <img src="assets/ATrain.99033.png" width="256" height="256" alt="火车头游戏内皮肤图标：蓝白竞速服与发光的蓝色胸口徽标 A-Train in-game skin icon">
           </div>
           <figcaption>
             <span data-lang="zh">角色游戏内图标（256×256，由 Unity 预制体直接渲染）</span>
@@ -134,7 +138,7 @@
           <article class="card c-homelander">
             <div class="card-stage">
               <span class="chip chip-id">99031</span>
-              <img src="assets/Homelander.99031.png" alt="祖国人游戏内皮肤图标：深蓝制服、金色鹰饰肩甲、红白条纹披风 Homelander in-game skin icon with navy suit, gold eagle shoulder pads and red-white striped cape" loading="lazy">
+              <img src="assets/Homelander.99031.png" width="256" height="256" alt="祖国人游戏内皮肤图标：深蓝制服、金色鹰饰肩甲、红白条纹披风 Homelander in-game skin icon with navy suit, gold eagle shoulder pads and red-white striped cape" loading="lazy">
             </div>
             <div class="card-body">
               <h3><span data-lang="zh">祖国人</span><span data-lang="en">Homelander</span></h3>
@@ -157,7 +161,7 @@
           <article class="card c-atrain">
             <div class="card-stage">
               <span class="chip chip-id">99033</span>
-              <img src="assets/ATrain.99033.png" alt="火车头游戏内皮肤图标：蓝白竞速服与发光的蓝色胸口徽标 A-Train in-game skin icon with a blue-and-white speed suit and glowing chest emblem" loading="lazy">
+              <img src="assets/ATrain.99033.png" width="256" height="256" alt="火车头游戏内皮肤图标：蓝白竞速服与发光的蓝色胸口徽标 A-Train in-game skin icon with a blue-and-white speed suit and glowing chest emblem" loading="lazy">
             </div>
             <div class="card-body">
               <h3><span data-lang="zh">火车头</span><span data-lang="en">A-Train</span></h3>
@@ -270,8 +274,8 @@
           <details class="faq-item">
             <summary><span data-lang="zh">皮肤没有出现在游戏内列表里？</span><span data-lang="en">The skin does not appear in the in-game list?</span></summary>
             <p>
-              <span data-lang="zh">确认 AethaModelSwap 已订阅并启用；确认三份 <code>.hastemodel</code> 与同名 JSON、PNG 位于同一内容目录且文件名与清单完全一致；修改本地覆盖后重启游戏。</span>
-              <span data-lang="en">Confirm AethaModelSwap is subscribed and enabled; confirm the three <code>.hastemodel</code> files sit alongside their matching JSON and PNG files with names exactly as listed; restart Haste after changing a local override.</span>
+              <span data-lang="zh">确认 AethaModelSwap 已订阅并启用；确认两份 <code>.hastemodel</code> 与同名 JSON、PNG 位于同一内容目录且文件名与清单完全一致；修改本地覆盖后重启游戏。</span>
+              <span data-lang="en">Confirm AethaModelSwap is subscribed and enabled; confirm the two <code>.hastemodel</code> files sit alongside their matching JSON and PNG files with names exactly as listed; restart Haste after changing a local override.</span>
             </p>
           </details>
           <details class="faq-item">
@@ -342,7 +346,7 @@
             </h3>
             <ul>
               <li><span data-lang="zh">进入游戏实测动画、脚部 IK、材质与朝向</span><span data-lang="en">In-game testing of animation, foot IK, materials and orientation</span></li>
-              <li><span data-lang="zh">用游戏内 Aetha ModelParamsEditor 校准三份 JSON 的 IK 参数</span><span data-lang="en">Calibrate the three IK JSONs with the in-game Aetha ModelParamsEditor</span></li>
+              <li><span data-lang="zh">用游戏内 Aetha ModelParamsEditor 校准两份 JSON 的 IK 参数</span><span data-lang="en">Calibrate the two IK JSONs with the in-game Aetha ModelParamsEditor</span></li>
               <li><span data-lang="zh">创建公开创意工坊条目并上传（封面、简介、署名与免责声明已备好）</span><span data-lang="en">Create the public Workshop item and upload it (cover, description, credits and disclaimer are ready)</span></li>
             </ul>
           </section>
@@ -446,7 +450,7 @@
     </div>
     <style>
     .xfl{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem 1rem;margin:.8rem 0 0;padding:0;font-size:.85rem;line-height:1.7}
-    .xfl a{color:inherit;opacity:.78;text-decoration:none;border-bottom:1px solid currentColor}
+    .xfl a{display:inline-block;color:inherit;opacity:.78;padding:4px 6px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
     .xfl a:hover,.xfl a:focus-visible{opacity:1}
     @media(max-width:420px){.xfl{font-size:.78rem;gap:.3rem .8rem}}
   </style>

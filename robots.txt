@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yangfanwudi.github.io/theboys-site/sitemap.xml
+Sitemap: https://theboys.vocabfan.online/sitemap.xml
